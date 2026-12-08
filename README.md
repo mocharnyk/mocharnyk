@@ -1,8 +1,8 @@
 # mocharnyk
 
-**LP and perps systems.**
+**LP, perps, points.**
 
-I build and run software around on-chain liquidity and perpetual futures.
+I build and run trading systems: LP terminals, perpetual hedges, and points farms.
 
 ## Focus
 
