@@ -1,16 +1,18 @@
 # mocharnyk
 
-**On-chain data, in TypeScript.**
+**LP terminals and trading systems.**
 
-Indexing pipelines, staking-reward data, and testnet infrastructure.
+I build and run software around on-chain liquidity and perps: Uniswap v4, Hyperliquid, Lighter, Robinhood Chain.
 
-## Focus
+## Building
 
-- **Indexers** — SubQuery projects over chain activity
-- **Staking** — reward data and subscriptions
-- **Testnets** — Evmos and Archway network configs
-- **Tooling** — TypeScript and Postgres
+- **LP terminals** — pools, ranges, fees, and out-of-range alerts (Mellora, Rangewise)
+- **Hedges** — LP and perps legs across Lighter, Omni / Variational, Hyperliquid
+- **Copy and execution** — Uniswap v4 LP copytrade, DEX–CEX spreads
+- **Products** — Catswap (bridges, lost-funds lookup), Stonk League, Neon Bay
+
+Nothing here signs for you. Wallets stay with the user.
 
 ## Contact
 
-Bring a specific problem. A clear issue on a repository is the best way to start.
+[x.com/mocharnyk_v](https://x.com/mocharnyk_v)
