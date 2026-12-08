@@ -12,4 +12,4 @@ I build and run trading systems: LP terminals, perpetual hedges, and points farm
 
 ## Contact
 
-[x.com/mocharnyk_v](https://x.com/mocharnyk_v)
+[x.com/mocharnyk_v](https://x.com/mocharnyk_v) · [t.me/mocharnyk_crypto](https://t.me/mocharnyk_crypto)
